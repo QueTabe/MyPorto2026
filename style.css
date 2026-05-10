@@ -33,12 +33,7 @@ section{
 /* Blur Background */
 
 .bg-blur{
-  position: fixed;
-  width: 350px;
-  height: 350px;
-  border-radius: 50%;
-  filter: blur(120px);
-  z-index: -1;
+  display: none;
 }
 
 .blur1{
